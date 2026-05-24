@@ -34,3 +34,16 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+<!-- * Dependencias -->
+
+npm install @supabase/ssr @dnd-kit/core @dnd-kit/sortable @dnd-kit/utilities @radix-ui/react-dialog @radix-ui/react-label @radix-ui/react-select @radix-ui/react-slot lucide-react class-variance-authority tailwind-merge clsx @clerk/nextjs
+
+npm install tw-animate-css
+
+npx shadcn@latest init
+
+<!-- * creacion de componentes -->
+
+damian@pcdamian MINGW64 ~/Desktop/TRELLO-CLONE/trello-v1 (master)
+npx shadcn add button card input label textarea dialog select badge
